@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "2.10.20",
+  "versionCode": 59,
+  "versionName": "2.10.21",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- 📱 หนังสั้นแนวตั้งแยกเป็น 2 เมนู: แนวตั้ง RONGYOK / แนวตั้ง ZITH (แถบ มาใหม่ / ยอดนิยม / พากย์ไทย / ซับไทย)"
+  "notes": "- 📱 Shopละคร (YouTube): กรอด้วย ◀▶ ลื่นขึ้น (กดค้างยิ่งนาน กระโดดยิ่งไกล กรอทีเดียวตอนปล่อยปุ่ม) · ปิดซับ YouTube ได้แน่นอนขึ้น"
 }
