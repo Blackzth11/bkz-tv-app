@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "2.10.18",
+  "versionCode": 57,
+  "versionName": "2.10.19",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- 📱 แก้เรื่องของ zith ที่เปิดแล้วขึ้น \"เปิดไม่ได้ (DECODING_FAILED)\": เครื่องที่ถอดรหัสวิดีโอแบบนั้นไม่ได้จะใช้ตัวถอดรหัสในแอปแทน\n- 🧸 AnimeRuka: แถบใหม่ อัพเดทล่าสุด"
+  "notes": "- 📱 หนังสั้นแนวตั้ง: แถบ rongyok กลับมาแล้ว (อยู่ท้ายแถบ zith) · ชื่อแถบบอกเว็บ rongyok / zith"
 }
