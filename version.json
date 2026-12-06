@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "2.10.21",
+  "versionCode": 60,
+  "versionName": "2.10.22",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- 📱 Shopละคร (YouTube): กรอด้วย ◀▶ ลื่นขึ้น (กดค้างยิ่งนาน กระโดดยิ่งไกล กรอทีเดียวตอนปล่อยปุ่ม) · ปิดซับ YouTube ได้แน่นอนขึ้น"
+  "notes": "ช่องสดที่ลิงก์หลักเปิดไม่ขึ้น สลับไปลิงก์สำรองเอง"
 }
