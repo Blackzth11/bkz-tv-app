@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "2.10.23",
+  "versionCode": 62,
+  "versionName": "2.10.24",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- 📡 ช่องสดที่ลิงก์หลักค้างจอดำ สลับไปลิงก์สำรองเอง"
+  "notes": "- 📡 ทีวี: แถบแรกเป็น 📺 ช่องไทย (🌐 ทีวีผ่านเว็บ ย้ายไปท้าย เว็บต้นทางเปลี่ยนตัวเล่น)\n- 📡 ช่องสดที่ลิงก์หลักค้างจอดำ สลับไปลิงก์สำรองเอง"
 }
