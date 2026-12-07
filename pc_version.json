@@ -1,6 +1,6 @@
 {
-  "version": "1.4.17",
+  "version": "1.4.18",
   "url": "https://github.com/Blackzth11/bkz-tv-app/releases/download/pc/BB24HD-VIP_PC.exe",
-  "sha256": "1e235cc352768d436173b04ba35b572033b5e08c73cb7733d8494323b2fac9ef",
-  "notes": "- 📱 หนังสั้นแนวตั้งแยกเป็น 2 เมนู: แนวตั้ง RONGYOK / แนวตั้ง ZITH (แถบ มาใหม่ / ยอดนิยม / พากย์ไทย / ซับไทย)"
+  "sha256": "12fd0f93117e873d11eac85c60b12b5e5875155b072e8da7ae600062aedacdef",
+  "notes": "- 📡 ช่องสดที่ลิงก์หลักค้างจอดำ สลับไปลิงก์สำรองเอง\n- 📡 เล่นช่องแบบ DASH ได้ (เช่น Workpoint)"
 }
