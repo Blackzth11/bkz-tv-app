@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "2.10.27",
+  "versionCode": 66,
+  "versionName": "2.10.28",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- ช่องกีฬาไทยชุดใหม่ (True Sport / True Premier / MONOMAX / beIN ไทย / PLAY SPORTS / SPOTV) แทนช่องเดิมที่เสีย\n- หนัง zith ที่บางช่วงหายจากต้นทาง ข้ามช่วงนั้นแล้วเล่นต่อ ไม่ขึ้นลิงก์เสีย"
+  "notes": "- ⚽ บอลสดวันนี้ ใช้รายการแมตช์ใหม่ กดคู่ที่แข่งอยู่ = เปิดดูสด ▲▼ = ช่องสำรองของคู่นั้น\n- ช่องกีฬาไทยชุดใหม่ (True / MONOMAX / beIN ไทย / PLAY SPORTS / SPOTV)"
 }
