@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "2.10.28",
+  "versionCode": 67,
+  "versionName": "2.10.29",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- ⚽ บอลสดวันนี้ ใช้รายการแมตช์ใหม่ กดคู่ที่แข่งอยู่ = เปิดดูสด ▲▼ = ช่องสำรองของคู่นั้น\n- ช่องกีฬาไทยชุดใหม่ (True / MONOMAX / beIN ไทย / PLAY SPORTS / SPOTV)"
+  "notes": "- ⚽ กีฬา: แถบ ช่องไทย อยู่ถัดจาก บอลสดวันนี้ / เอาแถบตารางบอลออก\n- ⚽ บอลสดวันนี้ ใช้รายการแมตช์ใหม่ กดคู่ที่แข่งอยู่ = เปิดดูสด ▲▼ = ช่องสำรอง"
 }
