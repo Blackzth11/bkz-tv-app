@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "2.10.25",
+  "versionCode": 64,
+  "versionName": "2.10.26",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- หนัง zith ที่มีช่วงวิดีโอหาย (ต้นทางลบไป) ข้ามช่วงนั้นแล้วเล่นต่อเอง ไม่ค้างรอสัญญาณจนขึ้นลิงก์เสีย"
+  "notes": "- หนัง zith ที่บางช่วงของวิดีโอหายไปจากต้นทาง ข้ามช่วงนั้นแล้วเล่นต่อเอง ไม่ขึ้นลิงก์เสียหลังดูได้ ~2 นาที"
 }
