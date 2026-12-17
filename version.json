@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "2.10.31",
+  "versionCode": 70,
+  "versionName": "2.10.32",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- แถบหมวดย่อยด้านบนกว้างเท่ากันเต็มแถว ไม่มีช่องว่างโล่ง\n- หน้าตาใหม่ ทองพรีเมียม + โลโก้ใหม่"
+  "notes": "- แถบหมวดย่อยของ หนัง/ซีรีส์ เต็มแถวพอดีจอทุกขนาด\n- หน้าตาใหม่ ทองพรีเมียม + โลโก้ใหม่"
 }
