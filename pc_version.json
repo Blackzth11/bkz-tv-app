@@ -1,6 +1,6 @@
 {
-  "version": "1.4.19",
+  "version": "1.4.20",
   "url": "https://github.com/Blackzth11/bkz-tv-app/releases/download/pc/BB24HD-VIP_PC.exe",
-  "sha256": "ac94cd3c560662d80b62d50515468e81bdca045927f6b84d9d96a11a04a53f96",
-  "notes": "- 📡 ทีวี: แถบแรกเป็น 📺 ช่องไทย (🌐 ทีวีผ่านเว็บ ย้ายไปท้าย)\n- 📡 ช่องสดที่ลิงก์หลักค้างจอดำ สลับไปลิงก์สำรองเอง\n- 📡 เล่นช่องแบบ DASH ได้ (เช่น Workpoint)"
+  "sha256": "b60607179de24098c6b959c31aeafabd2dd928f9151734fec0b7c0f2bc0b1277",
+  "notes": "- ช่องกีฬาไทยชุดใหม่ (True Sport / True Premier / MONOMAX / beIN ไทย / PLAY SPORTS / SPOTV) แทนช่องเดิมที่เสีย"
 }
