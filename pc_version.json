@@ -1,6 +1,6 @@
 {
-  "version": "1.4.20",
+  "version": "1.4.21",
   "url": "https://github.com/Blackzth11/bkz-tv-app/releases/download/pc/BB24HD-VIP_PC.exe",
-  "sha256": "b60607179de24098c6b959c31aeafabd2dd928f9151734fec0b7c0f2bc0b1277",
-  "notes": "- ช่องกีฬาไทยชุดใหม่ (True Sport / True Premier / MONOMAX / beIN ไทย / PLAY SPORTS / SPOTV) แทนช่องเดิมที่เสีย"
+  "sha256": "33ba31a09fc6c38525e5701c42cb717b46289a08b602a0f85b385876aef54f9f",
+  "notes": "- ⚽ บอลสดวันนี้ ใช้รายการแมตช์ใหม่ กดคู่ที่แข่งอยู่ = เปิดดูสด เลือกช่องสำรองได้ที่แถบล่าง (↑↓) Esc = กลับ\n- ช่องกีฬาไทยชุดใหม่ (True / MONOMAX / beIN ไทย / PLAY SPORTS / SPOTV)"
 }
