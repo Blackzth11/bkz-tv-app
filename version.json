@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "2.10.40",
+  "versionCode": 79,
+  "versionName": "2.10.41",
   "apkUrl": "https://github.com/Blackzth11/bkz-tv-app/releases/latest/download/BKZ_TV.apk",
-  "notes": "- 🧸 AnimeRuka: ใช้รีโมทกรอได้แล้ว กด ◀▶ ซ้ำหรือกดค้างได้ มีเวลาขึ้นบนจอ ปุ่ม OK = เล่น/หยุด\n- ▶ AnimeRuka: จำจุดที่ดูค้างไว้ อยู่ในเมนู \"ดูต่อ\" และจบตอนแล้วเล่นตอนถัดไปให้เอง"
+  "notes": "- 🧸 AnimeRuka บนทีวีรุ่นเก่า (เช่น Sony): กด OK ที่ปุ่ม +10 / -10 ซ้ำได้แล้ว ไม่หยุดเอง\n- 🎮 AnimeRuka: ปุ่ม ▲▼ ไม่เปลี่ยนตอนแล้ว (เปลี่ยนตอนจากหน้าเรื่อง หรือปุ่ม CH+ / CH-)"
 }
